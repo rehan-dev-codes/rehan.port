@@ -1,0 +1,9 @@
+server/
+.env.local
+.env.*.local
+node_modules/
+dist/
+.git/
+.gitignore
+README.md
+patches/
